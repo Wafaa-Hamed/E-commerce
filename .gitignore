@@ -1,0 +1,27 @@
+############################
+# Flutter
+############################
+build/
+.dart_tool/
+.pub/
+**/Generated.xcconfig
+**/Flutter.podspec
+**/ephemeral/
+
+############################
+# Node.js / TsED
+############################
+node_modules/
+dist/
+.env
+.env.* 
+coverage/
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+############################
+# VS Code
+############################
+.vscode/

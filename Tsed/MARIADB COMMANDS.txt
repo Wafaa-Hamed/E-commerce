@@ -1,0 +1,25 @@
+CONNECT TO MARIADB
+
+mysql -u root -p
+enter password:123456
+
+Welcome to mariadb
+
+to connect to a specific database, do this :
+use [database_name] ex : db name (E-commerce) -> use `E-commerce`;
+
+
+to delete a table :
+drop table (table_name): ex table users => drop table users;
+
+NOTE : if the table has relashionship with other tables, you need to delete both !!
+
+SET FOREIGN_KEY_CHECKS=0;  (to disable the foreign keys check)
+drop table users; drop table orders;
+SET FOREIGN_KEY_CHECKS=1;
+
+to delete a database ;
+drop database (db name);  ex: drop database `E-commerce`;
+
+to create a database :
+create database `E-commerce`;
