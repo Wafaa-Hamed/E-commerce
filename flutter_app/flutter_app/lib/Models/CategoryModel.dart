@@ -37,7 +37,6 @@ class CategoryModel {
     };
   }
 
-  // 👇 هنا التعديل المهم
   factory CategoryModel.fromJson(Map<String, dynamic> json) {
     return CategoryModel(
       id: json['id'],
